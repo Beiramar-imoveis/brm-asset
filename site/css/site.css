@@ -995,3 +995,9 @@ html:not(.motion) .tl-item--brm .tl-dot { background: var(--accent); }
 @media (max-width: 760px) {
   .video-play svg { padding: 14px 12px 14px 16px; width: 20px; height: 20px; }
 }
+
+/* Ficha técnica dos fundos: rótulo à esquerda e valor à direita na mesma
+   linha, também no celular (o valor quebra dentro da própria coluna). */
+.page .ficha-row[style] { display: grid !important; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; column-gap: 20px; }
+.ficha-row > span:last-child { text-align: right; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .page .ficha-row[style] { column-gap: 14px; font-size: 14px !important; } }
