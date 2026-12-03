@@ -553,7 +553,7 @@ window.BRM_I18N_EN = {
   "e autorizo o uso dos meus dados para retorno deste contato, conforme a LGPD.": "and authorize the use of my data to reply to this inquiry, in accordance with Brazil's LGPD.",
   "Enviar mensagem": "Send message",
   "Asa Sul, Brasília — DF · 70236-510": "Asa Sul, Brasília — DF · 70236-510, Brazil",
-  "Centro, Florianópolis — SC · 88015-530": "Centro, Florianópolis — SC · 88015-530, Brazil",
+  "Centro, Florianópolis — SC · 88015-300": "Centro, Florianópolis — SC · 88015-300, Brazil",
   // Política de Privacidade, Termos de Uso, Cookies e aviso de cookies
   "Política de Privacidade — BRM Asset": "Privacy Policy — BRM Asset",
   "Como a BRM Asset trata dados pessoais, em conformidade com a LGPD.": "How BRM Asset processes personal data, in accordance with the LGPD.",
@@ -726,10 +726,8 @@ window.BRM_I18N_EN = {
   // Vídeos dos fundos (3T26)
   "Relatório em vídeo · 3T26": "Video report · Q3 2026",
   "Pedro Fernandes, CEO do Grupo Beiramar, comenta os resultados do BRM MCMV no terceiro trimestre de 2026.": "Pedro Fernandes, CEO of Grupo Beiramar, discusses BRM MCMV's results for the third quarter of 2026.",
-  "Pedro Fernandes, CEO do Grupo Beiramar, comenta os resultados do BRM Multiestratégia no terceiro trimestre de 2026.": "Pedro Fernandes, CEO of Grupo Beiramar, discusses BRM Multiestratégia's results for the third quarter of 2026.",
   "Assistir no YouTube": "Watch on YouTube",
   "Assistir ao relatório do BRM MCMV em vídeo": "Watch the BRM MCMV video report",
-  "Assistir ao relatório do BRM Multiestratégia em vídeo": "Watch the BRM Multiestratégia video report",
   "Algumas páginas dos fundos têm vídeos hospedados no YouTube (Google), exibidos em modo de privacidade aprimorada. Nenhum conteúdo do YouTube é carregado antes de você clicar em reproduzir; a partir desse clique, o YouTube pode usar cookies e armazenamento próprios, conforme a política de privacidade do Google.": "Some fund pages feature videos hosted on YouTube (Google), shown in privacy-enhanced mode. No YouTube content is loaded until you press play; from that click on, YouTube may use its own cookies and storage, under Google's privacy policy.",
   // Time: Maria Eduarda Pedreira
   "Advogada | Jurídico Interno": "Attorney | In-house Legal",
