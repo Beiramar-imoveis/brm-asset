@@ -308,23 +308,23 @@
 <h2 style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -1.5px; line-height: 1.15">Receba relatórios, análises e avisos sobre novas ofertas.</h2>
 <p style="margin: 0; font-size: 16px; color: #D5E1F5; line-height: 1.5">Conteúdo mensal, direto da gestora. Sem excesso de e-mails.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 16px">
+<form class="site-form" action="enviar.php" method="post" data-form="newsletter" style="display: flex; flex-direction: column; gap: 16px"><input type="hidden" name="formulario" value="newsletter"><div class="hp-field" aria-hidden="true"><label>Deixe este campo em branco<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #D5E1F5">Nome<input type="text" style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 14px; font-size: 15px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #D5E1F5">E-mail<input type="email" style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 14px; font-size: 15px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #D5E1F5">Nome<input type="text" name="nome" autocomplete="name" maxlength="120" style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 14px; font-size: 15px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #D5E1F5">E-mail<input type="email" name="email" autocomplete="email" maxlength="160" required="" style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 14px; font-size: 15px"></label>
 </div>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #D5E1F5">Eu sou
-<select style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 12px; font-size: 15px; color: #001320">
+<select name="perfil" style="height: 48px; border-radius: 10px; border: 1px solid #5C7FBF; background: #FFFFFF; padding: 0 12px; font-size: 15px; color: #001320">
 <option>Investidor</option>
 <option>Cotista</option>
 <option>Incorporador</option>
 <option>Imprensa</option>
 </select></label>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: #D5E1F5; line-height: 1.4"><input type="checkbox" style="margin-top: 2px">Concordo com a Política de Privacidade e com o uso dos meus dados para envio de comunicações.</label>
-<button type="button" style="flex-shrink: 0; height: 52px; padding: 0 32px; border-radius: 999px; border: none; background: var(--white); color: var(--blue); font-size: 15px; font-weight: 600">Cadastrar</button>
+<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: #D5E1F5; line-height: 1.4"><input type="checkbox" name="consentimento" value="sim" required="" style="margin-top: 2px">Concordo com a Política de Privacidade e com o uso dos meus dados para envio de comunicações.</label>
+<button type="submit" style="flex-shrink: 0; height: 52px; padding: 0 32px; border-radius: 999px; border: none; background: var(--white); color: var(--blue); font-size: 15px; font-weight: 600">Cadastrar</button>
 </div>
-</div>
+<p class="form-status" role="status" aria-live="polite"></p></form>
 </section>
 
 <footer style="height: 560px; box-sizing: border-box; background: #001320; color: #FFFFFF; padding: 80px 80px 40px; display: flex; flex-direction: column; justify-content: space-between">

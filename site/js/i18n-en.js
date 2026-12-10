@@ -731,5 +731,14 @@ window.BRM_I18N_EN = {
   "Algumas páginas dos fundos têm vídeos hospedados no YouTube (Google), exibidos em modo de privacidade aprimorada. Nenhum conteúdo do YouTube é carregado antes de você clicar em reproduzir; a partir desse clique, o YouTube pode usar cookies e armazenamento próprios, conforme a política de privacidade do Google.": "Some fund pages feature videos hosted on YouTube (Google), shown in privacy-enhanced mode. No YouTube content is loaded until you press play; from that click on, YouTube may use its own cookies and storage, under Google's privacy policy.",
   // Time: Maria Eduarda Pedreira
   "Advogada | Jurídico Interno": "Attorney | In-house Legal",
-  "Responsável pelo suporte jurídico e pela conformidade legal das operações da BRM Asset, com atuação em estruturação de negócios imobiliários, contratos e due diligence. Advogada, pós-graduada em Direito Civil e Defesa do Consumidor, com experiência em compliance e LGPD.": "Provides legal support and ensures the legal compliance of BRM Asset's operations, working on real estate deal structuring, contracts and due diligence. An attorney with a postgraduate degree in Civil Law and Consumer Protection, experienced in compliance and data protection (LGPD)."
+  "Responsável pelo suporte jurídico e pela conformidade legal das operações da BRM Asset, com atuação em estruturação de negócios imobiliários, contratos e due diligence. Advogada, pós-graduada em Direito Civil e Defesa do Consumidor, com experiência em compliance e LGPD.": "Provides legal support and ensures the legal compliance of BRM Asset's operations, working on real estate deal structuring, contracts and due diligence. An attorney with a postgraduate degree in Civil Law and Consumer Protection, experienced in compliance and data protection (LGPD).",
+  // Formulários
+  "Deixe este campo em branco": "Leave this field empty",
+  "Enviando…": "Sending…",
+  "Mensagem enviada. Nosso time retorna em até 2 dias úteis.": "Message sent. Our team will get back to you within 2 business days.",
+  "Cadastro realizado. Você passará a receber nossos relatórios e avisos.": "You're signed up. You'll start receiving our reports and updates.",
+  "Inscrição realizada. Você receberá as atualizações do fundo no seu e-mail.": "You're subscribed. You'll receive the fund's updates by e-mail.",
+  "Confira os campos obrigatórios e tente novamente.": "Please check the required fields and try again.",
+  "Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente de novo.": "Too many attempts in a short time. Please wait a few minutes and try again.",
+  "Não foi possível enviar agora. Tente novamente ou escreva para ri@brmasset.com.br.": "We couldn't send it right now. Please try again or write to ri@brmasset.com.br."
 };

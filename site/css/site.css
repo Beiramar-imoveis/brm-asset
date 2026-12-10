@@ -1001,3 +1001,16 @@ html:not(.motion) .tl-item--brm .tl-dot { background: var(--accent); }
 .page .ficha-row[style] { display: grid !important; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; column-gap: 20px; }
 .ficha-row > span:last-child { text-align: right; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .page .ficha-row[style] { column-gap: 14px; font-size: 14px !important; } }
+
+/* ---------- Formulários (enviados por enviar.php para ri@brmasset.com.br) ---------- */
+.site-form { margin: 0; }
+.hp-field { position: absolute !important; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.form-status { margin: 0; font-size: 14px; line-height: 1.5; font-weight: 600; }
+.form-status:empty { display: none; }
+.site-form[data-form="contato"] .form-status { color: #4A5866; }
+.site-form[data-form="contato"] .form-status.is-ok { color: #0F7A4A; }
+.site-form[data-form="contato"] .form-status.is-error { color: #B42318; }
+.site-form:not([data-form="contato"]) .form-status { color: #D5E1F5; }
+.site-form:not([data-form="contato"]) .form-status.is-ok { color: #BDF2D5; }
+.site-form:not([data-form="contato"]) .form-status.is-error { color: #FFD4D0; }
+.site-form button[aria-busy="true"] { opacity: .65; cursor: progress; }

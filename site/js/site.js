@@ -435,4 +435,50 @@
     btn.remove();
     f.focus();
   });
+  // Formulários: enviados para enviar.php, que manda um e-mail para
+  // ri@brmasset.com.br. Sem JavaScript, o envio comum também funciona.
+  var FORM_OK = {
+    contato: 'Mensagem enviada. Nosso time retorna em até 2 dias úteis.',
+    newsletter: 'Cadastro realizado. Você passará a receber nossos relatórios e avisos.',
+    fundo: 'Inscrição realizada. Você receberá as atualizações do fundo no seu e-mail.'
+  };
+  var FORM_ERRO = {
+    campos: 'Confira os campos obrigatórios e tente novamente.',
+    limite: 'Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente de novo.',
+    padrao: 'Não foi possível enviar agora. Tente novamente ou escreva para ri@brmasset.com.br.'
+  };
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form.classList || !form.classList.contains('site-form') || !window.fetch || !window.FormData) return;
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    var status = form.querySelector('.form-status');
+    if (btn.getAttribute('aria-busy') === 'true') return;
+    function mostrar(classe, texto) {
+      status.className = 'form-status' + (classe ? ' ' + classe : '');
+      status.textContent = I18N.t(texto);
+    }
+    btn.setAttribute('aria-busy', 'true');
+    btn.disabled = true;
+    mostrar('', 'Enviando…');
+    fetch(form.getAttribute('action'), {
+      method: 'POST', body: new FormData(form), credentials: 'same-origin', headers: { Accept: 'application/json' }
+    })
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+      .then(function (res) {
+        if (res && res.ok) { form.reset(); mostrar('is-ok', FORM_OK[form.dataset.form] || FORM_OK.contato); }
+        else mostrar('is-error', FORM_ERRO[res && res.erro] || FORM_ERRO.padrao);
+      })
+      .catch(function () { mostrar('is-error', FORM_ERRO.padrao); })
+      .then(function () { btn.disabled = false; btn.removeAttribute('aria-busy'); });
+  });
+
+  // Retorno do envio sem JavaScript (enviar.php volta com ?enviado=1 ou ?erro=1)
+  document.addEventListener('DOMContentLoaded', function () {
+    var q = location.search, form = document.querySelector('form.site-form');
+    if (!form || !/[?&](enviado|erro)=1/.test(q)) return;
+    var status = form.querySelector('.form-status'), ok = /enviado=1/.test(q);
+    status.className = 'form-status ' + (ok ? 'is-ok' : 'is-error');
+    status.textContent = I18N.t(ok ? (FORM_OK[form.dataset.form] || FORM_OK.contato) : FORM_ERRO.padrao);
+  });
 })();
