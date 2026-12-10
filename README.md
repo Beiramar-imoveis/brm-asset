@@ -129,10 +129,24 @@ cd site && python3 -m http.server
 As exportações originais do design (arquivos `*.dc.html`) foram removidas em novembro de 2026 e continuam
 disponíveis no histórico do Git, se forem necessárias.
 
+## Formulários
+
+Os 5 formulários do site enviam e-mail para **ri@brmasset.com.br** por meio de `site/enviar.php`, que usa o PHP da própria hospedagem (Hostinger), sem serviço de terceiros:
+
+| Formulário | Página | Assunto do e-mail |
+|---|---|---|
+| Envie sua mensagem | Contato | `[Site BRM Asset] Novo contato pelo site — <tipo> — <nome>` |
+| Receba relatórios, análises e avisos | Início | `[Site BRM Asset] Novo cadastro para receber relatórios e avisos — <nome>` |
+| Fique por dentro | BRM MCMV, BRM Multiestratégia, BRM Renda | `[Site BRM Asset] Nova inscrição para atualizações do <fundo> — <e-mail>` |
+
+- Destinatário e remetente ficam no topo de `site/enviar.php` (`DESTINO` e `REMETENTE`). O remetente precisa ser uma conta de e-mail existente do domínio `brmasset.com.br`.
+- "Responder" no e-mail recebido responde direto para quem preencheu o formulário.
+- Proteções: campo isca contra robôs, aceita só envios do próprio site, valida e-mail e campos obrigatórios, impede injeção de cabeçalhos e limita a 5 envios a cada 10 minutos por visitante.
+- Teste local: `php -d sendmail_path="tee /tmp/email.eml" -S 127.0.0.1:8770 -t site` e enviar um formulário em http://127.0.0.1:8770/contato.html.
+
 ## Pendências de conteúdo
 
 - Notícias ainda apontam para `#`.
 - Políticas: preencher o encarregado (DPO) e validar os textos com o Jurídico/Compliance.
-- O formulário de contato não tem envio configurado (precisa de backend ou serviço de formulários).
 - Foto do Jardins do Cerrado (Atuação) e selos "Fundo: [a definir]" dos empreendimentos.
 - O design só tem versões desktop: a adaptação para tablet e celular foi feita no CSS.
